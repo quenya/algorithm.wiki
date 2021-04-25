@@ -7,19 +7,6 @@ public class Main {
     static int arr[];
     static int suml[];
     public static void main(String[] args) throws IOException {
-        /*
-        입력 형태
-        첫 번째 줄에 숫자의 개수 n 입력
-        두 번째 줄에 n개의 수가 공백을 기준으로 입력
-        세 번째 줄에 left~right합을 구하고자 하는 left와 right가 공백으로 구분되어 입력
-        ex.
-        입력 
-        5
-        1 2 3 4 5
-        1 3
-        출력
-        9
-        */
         StringTokenizer st = new StringTokenizer(br.readLine());
         int n = Integer.parseInt(st.nextToken()); // 숫자의 총 개수
         arr = new int[n]; // 숫자들을 기록한 배열
