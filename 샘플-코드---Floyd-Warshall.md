@@ -1,7 +1,8 @@
 import java.io.*;
 import java.util.*;
 
-class Node implements Comparable<Node>{
+class Main {
+static class Node implements Comparable<Node>{
     int to, dist;
     Node(int to, int dist) {
         this.to = to;
@@ -16,7 +17,6 @@ class Node implements Comparable<Node>{
     }
 }
 
-class Main {
     static BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
     static BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
     public static void main(String[] args) throws IOException {        
